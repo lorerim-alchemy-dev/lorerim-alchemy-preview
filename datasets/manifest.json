@@ -1,0 +1,14 @@
+{
+  "datasets": [
+    {
+      "datasetFingerprint": "e51285bb0077eaaa630afdedad16f82a8b696d9bba54a52a09e40fa6ca41ad80",
+      "datasetId": "5.0.4.8/r1",
+      "lorerimVersion": "5.0.4.8",
+      "metadataPath": "5.0.4.8/r1/metadata.json",
+      "revision": 1,
+      "sourceFingerprint": "4f08161e125309f392c2a1ea49b449af9a0fc54d1ac93727c41cf85b462abe34"
+    }
+  ],
+  "defaultDataset": "5.0.4.8/r1",
+  "schemaVersion": 1
+}

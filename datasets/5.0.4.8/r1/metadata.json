@@ -1,0 +1,309 @@
+{
+  "comparisonBaseline": null,
+  "counts": {
+    "ingredientEffects": 1304,
+    "ingredients": 326,
+    "magicEffects": 76,
+    "plantability": 29
+  },
+  "dataContractVersion": 5,
+  "dataset": {
+    "datasetFingerprint": "e51285bb0077eaaa630afdedad16f82a8b696d9bba54a52a09e40fa6ca41ad80",
+    "datasetId": "5.0.4.8/r1",
+    "lorerimVersion": "5.0.4.8",
+    "revision": 1
+  },
+  "pipelineContractVersion": 6,
+  "publishedArtifacts": [
+    {
+      "byteLength": 243147,
+      "filename": "elemental-alchemy.json",
+      "recordCount": 1,
+      "sha256": "f52bf2bc7b0a45e68189c1e8cd971a29fe1a186b87eb0ca01d1a932d54303fc2"
+    },
+    {
+      "byteLength": 232900,
+      "filename": "ingredient-effects.json",
+      "recordCount": 1304,
+      "sha256": "cbc7b82695f47c035296c19313193bab95b53f4edf434a17acd087551336a3d9"
+    },
+    {
+      "byteLength": 144799,
+      "filename": "ingredients.json",
+      "recordCount": 326,
+      "sha256": "570f4ec1f766139dfc7e87a866232459399d5de13917fd61c89cd3627056d4ae"
+    },
+    {
+      "byteLength": 52115,
+      "filename": "magic-effects.json",
+      "recordCount": 76,
+      "sha256": "aa7cc430072934ce61841d422f43dd928d01925e35413c2032b59961884fdff8"
+    },
+    {
+      "byteLength": 12890,
+      "filename": "plantability.json",
+      "recordCount": 29,
+      "sha256": "99843597dfe3bbb59c8a430b1a290cd708f429dd749c6f18eb7496134e3ae376"
+    },
+    {
+      "byteLength": 574576,
+      "filename": "runtime-mechanics.json",
+      "recordCount": 1,
+      "sha256": "30fb5832dee2e451c9aa0b7b41b33b832d3c19d2f7ee38daf49dde4248124daa"
+    }
+  ],
+  "reportArtifacts": [
+    {
+      "byteLength": 746479,
+      "path": "data/reports/5.0.4.8/r1/changes.json",
+      "sha256": "1d76d20d1c8ec0401fd96f0f893bac8ef05c6f9dd07917b61bcfff79cd2a13d5"
+    },
+    {
+      "byteLength": 314,
+      "path": "data/reports/5.0.4.8/r1/changes.md",
+      "sha256": "c3152d079f721409ba20f89b638894afd2ff44c4414750423456ef9b3bf76bc1"
+    },
+    {
+      "byteLength": 87,
+      "path": "data/reports/5.0.4.8/r1/elemental-semantic-changes.json",
+      "sha256": "5aa0ef89ef191c7d7d1e0fe605c7ea41593aa9b07992a0b64f69636177c45635"
+    },
+    {
+      "byteLength": 789,
+      "path": "data/reports/5.0.4.8/r1/elemental-validation.json",
+      "sha256": "c7556ed3046ea40e7f7f520054a45bceb67b354b1d7f0409ae4705ca11eb72e6"
+    },
+    {
+      "byteLength": 151888,
+      "path": "data/reports/5.0.4.8/r1/mechanical-review.json",
+      "sha256": "7174f303a8fd9155946a15981e1965d147932e6b411eba9b7e85c0602ccde97e"
+    },
+    {
+      "byteLength": 3483045,
+      "path": "data/reports/5.0.4.8/r1/normalized-schema4.json",
+      "sha256": "b29477bf141534f9011234d0f354b8b89889523abfc8409fa1e878ba7c315f2e"
+    },
+    {
+      "byteLength": 189,
+      "path": "data/reports/5.0.4.8/r1/semantic-changes.json",
+      "sha256": "8c3048cd5310d1122d1feb66f2bb7bd938aa1588e3d2237c10b72f9f8ae3d19e"
+    },
+    {
+      "byteLength": 1200974,
+      "path": "data/reports/5.0.4.8/r1/validation.json",
+      "sha256": "11617ce912cc542b2430953879b9516e48e22dd47e79637220b4d1d46f6dbd0d"
+    },
+    {
+      "byteLength": 840,
+      "path": "data/reports/5.0.4.8/r1/validation.md",
+      "sha256": "fe4b03d4a9f2073e1104ea78ef00ded78718bffe77d8156192092f93d9d48fe6"
+    }
+  ],
+  "schemaVersion": 1,
+  "source": {
+    "files": [
+      {
+        "bom": "none",
+        "byteLength": 1703,
+        "filename": "[NoDelete] alchemy_tree_nodes.csv",
+        "finalNewline": "crlf",
+        "lineEndingStyle": "crlf",
+        "sha256": "e1f76203b3e25907571c1af7ac20fb119b29ef386f170da54db8077d7eb1dfec"
+      },
+      {
+        "bom": "none",
+        "byteLength": 121453,
+        "filename": "[NoDelete] discovery_candidates.csv",
+        "finalNewline": "crlf",
+        "lineEndingStyle": "crlf",
+        "sha256": "56653d2a2682d80a038dcb1eb0f93e4e9bd9689e4a4e48561b3c26f70fb5e6a4"
+      },
+      {
+        "bom": "none",
+        "byteLength": 23926,
+        "filename": "[NoDelete] elemental_candidates.csv",
+        "finalNewline": "crlf",
+        "lineEndingStyle": "crlf",
+        "sha256": "a639a51742724617a48b0135e21be17dc953bb7a797e8fb748b27f88c8a0104a"
+      },
+      {
+        "bom": "none",
+        "byteLength": 373559,
+        "filename": "[NoDelete] elemental_elements.csv",
+        "finalNewline": "crlf",
+        "lineEndingStyle": "crlf",
+        "sha256": "a26ff26bd5a4f04259be9765e0446292d7eebfb7fd2bb7d59f91d7f6f37e0084"
+      },
+      {
+        "bom": "none",
+        "byteLength": 559,
+        "filename": "[NoDelete] elemental_manifest.csv",
+        "finalNewline": "crlf",
+        "lineEndingStyle": "crlf",
+        "sha256": "bbc274044d25329f225ebb2b4b8df6754b76235eed9a69d7a57a68c40757aeff"
+      },
+      {
+        "bom": "none",
+        "byteLength": 10822,
+        "filename": "[NoDelete] elemental_records.csv",
+        "finalNewline": "crlf",
+        "lineEndingStyle": "crlf",
+        "sha256": "a3a9e65e379f2604dde08a13cc70f44e45dd2a42f834cc3f6efe888fa3819036"
+      },
+      {
+        "bom": "none",
+        "byteLength": 28107,
+        "filename": "[NoDelete] elemental_relationships.csv",
+        "finalNewline": "crlf",
+        "lineEndingStyle": "crlf",
+        "sha256": "c4e6a240eb200fc55f0ff8f1224f3f68106e59df8d982e0339b5731d7590a97f"
+      },
+      {
+        "bom": "none",
+        "byteLength": 4659,
+        "filename": "[NoDelete] elemental_summary.txt",
+        "finalNewline": "crlf",
+        "lineEndingStyle": "crlf",
+        "sha256": "9c00ca7d3a58e451f9e66117b7e0f6cd4bb16524c12c44ab5e6458e0ec0c8c00"
+      },
+      {
+        "bom": "none",
+        "byteLength": 13,
+        "filename": "[NoDelete] extraction_warnings.csv",
+        "finalNewline": "crlf",
+        "lineEndingStyle": "crlf",
+        "sha256": "83f509d8eb1dd00619670d1b1f7adaee0ff665ded0c7346120ddb673954c4185"
+      },
+      {
+        "bom": "none",
+        "byteLength": 262,
+        "filename": "[NoDelete] game_settings.csv",
+        "finalNewline": "crlf",
+        "lineEndingStyle": "crlf",
+        "sha256": "834bafbd0f00fdbb174665e9b5d22e1e5eca068403198b11e9cd8c88cea6f963"
+      },
+      {
+        "bom": "none",
+        "byteLength": 21659659,
+        "filename": "[NoDelete] gameplay_fields.csv",
+        "finalNewline": "crlf",
+        "lineEndingStyle": "crlf",
+        "sha256": "d8e755332e4aa976826a6e87f741670f1e395c0221b230593f1681bd405cedaa"
+      },
+      {
+        "bom": "none",
+        "byteLength": 591747,
+        "filename": "[NoDelete] gameplay_records.csv",
+        "finalNewline": "crlf",
+        "lineEndingStyle": "mixed",
+        "sha256": "514d7b8d6cc1fe0d22a822a57f5a5c9fba89ec0a99a2bb20cbce592be6eb96db"
+      },
+      {
+        "bom": "none",
+        "byteLength": 98561,
+        "filename": "[NoDelete] ingredient_effects.csv",
+        "finalNewline": "crlf",
+        "lineEndingStyle": "crlf",
+        "sha256": "3b9a9c5f96ae2fb5fb469c21a204c009753f08e54f7c71edfb640f0a5cce2111"
+      },
+      {
+        "bom": "none",
+        "byteLength": 69081,
+        "filename": "[NoDelete] ingredients.csv",
+        "finalNewline": "crlf",
+        "lineEndingStyle": "crlf",
+        "sha256": "bd7c32aa45691a731898e9be58f702196e714aecca1fc7ac91d813c322bae8c3"
+      },
+      {
+        "bom": "none",
+        "byteLength": 28892,
+        "filename": "[NoDelete] magic_effects.csv",
+        "finalNewline": "crlf",
+        "lineEndingStyle": "crlf",
+        "sha256": "9e3fc1b946eb77d9396f6f8718a1e3747d6c9306de92d3e444ec2c10cfa0620c"
+      },
+      {
+        "bom": "none",
+        "byteLength": 881,
+        "filename": "[NoDelete] manifest.json",
+        "finalNewline": "crlf",
+        "lineEndingStyle": "crlf",
+        "sha256": "678a43aef4407f522502257a632968c50bd76b4ebbc6049488b34211246146f3"
+      },
+      {
+        "bom": "none",
+        "byteLength": 6220,
+        "filename": "[NoDelete] mechanical_candidates.csv",
+        "finalNewline": "crlf",
+        "lineEndingStyle": "crlf",
+        "sha256": "3cfe605b89272274c4a15880c228140762faaa1a109509e339bc364b1e602311"
+      },
+      {
+        "bom": "none",
+        "byteLength": 6089,
+        "filename": "[NoDelete] plantability.csv",
+        "finalNewline": "crlf",
+        "lineEndingStyle": "crlf",
+        "sha256": "b5d3d3c379a1ff96104535205c89fe636db4e8e2fe9025a5b50bb2ca6503096f"
+      },
+      {
+        "bom": "none",
+        "byteLength": 4928,
+        "filename": "[NoDelete] playable_races.csv",
+        "finalNewline": "crlf",
+        "lineEndingStyle": "crlf",
+        "sha256": "4993272eff6249c44d5b77c09aae3d8c18393ea3e2f4a7012cf9e77632f42f2d"
+      },
+      {
+        "bom": "none",
+        "byteLength": 1890801,
+        "filename": "[NoDelete] reference_audit.csv",
+        "finalNewline": "crlf",
+        "lineEndingStyle": "crlf",
+        "sha256": "6b2719d4ff8eb7f57a2ab53267861e6a003cb92c01479ce1851d63e4d5f5e50e"
+      },
+      {
+        "bom": "none",
+        "byteLength": 1019724,
+        "filename": "[NoDelete] registry_evidence.csv",
+        "finalNewline": "crlf",
+        "lineEndingStyle": "crlf",
+        "sha256": "397d625f14799df5bdcaed8a2aea8fa20d3dfe14e8d9079394d5fd74f4df9c82"
+      }
+    ],
+    "fingerprint": "4f08161e125309f392c2a1ea49b449af9a0fc54d1ac93727c41cf85b462abe34",
+    "manifest": {
+      "counts": {
+        "alchemyTreeNodes": 17,
+        "ambiguousPlantRegistrations": 0,
+        "discoveryCandidates": 881,
+        "extractionWarnings": 0,
+        "gameSettings": 3,
+        "gameplayFields": 164807,
+        "gameplayRecords": 3326,
+        "ingredientEffects": 1304,
+        "ingredients": 326,
+        "magicEffects": 76,
+        "mechanicalCandidates": 55,
+        "plantability": 29,
+        "playableRaces": 10,
+        "plugins": 3492,
+        "referenceOccurrences": 11125,
+        "registryEvidenceRows": 4362,
+        "skippedIngredients": 0,
+        "unresolvedEffects": 0
+      },
+      "developmentOnly": false,
+      "exportSchemaVersion": 4,
+      "exportedAtLocal": "2026-12-18T14:55:46",
+      "extractorVersion": "3.0.1",
+      "game": "Skyrim Special Edition",
+      "lorerimVersion": "5.0.4.8",
+      "versionDetection": {
+        "method": "mo2-separator",
+        "source": "mods/5.0.4.8_separator"
+      },
+      "xEditVersion": "unknown"
+    }
+  }
+}

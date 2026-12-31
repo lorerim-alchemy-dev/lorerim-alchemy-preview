@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "status": "migration-review",
+  "datasetId": "6.0.0/r1",
+  "lorerimVersion": "6.0.0",
+  "revision": 1,
+  "sourceFingerprint": "6b835c45e430a60f19a8489828899f3f3e2950a893f299c909266fe917de1183",
+  "datasetFingerprint": "752e0ee98da70e6887b814a8b40fece7a41a391d6b8d0d871575c4a8ba3495cd",
+  "components": {
+    "schema4Fingerprint": "24c9310f7827252633952e6aa5bc83a59e3dd69c5f0b28993ab2e21d234d4503",
+    "elementalAlchemyFingerprint": "6106ceed14cdecc6366a85b6a7c36ed117497996b25373677350070179c89830"
+  },
+  "validation": {
+    "mainErrors": 0,
+    "elementalErrors": 0,
+    "elementalDiscrepancies": 0
+  }
+}
