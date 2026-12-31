@@ -13,7 +13,7 @@
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
     <meta name="theme-color" content="#101315" />
     <!-- Paint the saved sky before the module graph and styles arrive. -->
-    <style>html{background-color:#101315}html[data-theme=light]{background-color:#e7e6dc}</style>
+    <style>html{background-color:#101315}html[data-theme=light]{background-color:#c6cecc}</style>
     <script>
       try {
         const base = '/lorerim-alchemy-preview/'
@@ -22,13 +22,13 @@
         const { appearance } = JSON.parse(localStorage.getItem('lorerim:' + mount + ':lorerim.ui.presentation.v1') || '{}')
         if (appearance === 'light' || (appearance === 'system' && matchMedia('(prefers-color-scheme: light)').matches)) {
           document.documentElement.dataset.theme = 'light'
-          document.querySelector('meta[name="theme-color"]').content = '#e7e6dc'
+          document.querySelector('meta[name="theme-color"]').content = '#c6cecc'
         }
       } catch {}
     </script>
     <title>LoreRim Alchemy Dev</title>
-    <script type="module" crossorigin src="/lorerim-alchemy-preview/assets/index-Zg8NvD7n.js"></script>
-    <link rel="stylesheet" crossorigin href="/lorerim-alchemy-preview/assets/index-tPe0ULDm.css">
+    <script type="module" crossorigin src="/lorerim-alchemy-preview/assets/index-DaGzFFqK.js"></script>
+    <link rel="stylesheet" crossorigin href="/lorerim-alchemy-preview/assets/index-CO71fgyI.css">
   </head>
   <body>
     <div id="root"></div>
